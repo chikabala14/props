@@ -1,23 +1,20 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import "./App.css";
+import Header from "./component/header/header";
+
+import sam from "./component/images/sam.svg";
+import cyn from "./component/images/cyn.svg";
+import eli from "./component/images/eli.svg";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="team-wrapper">
+      <h2>Meet The Team</h2>
+      <div className="team-list">
+        <Header image={sam} name="Samuel K. Ujunwa" role="Team Lead" />
+        <Header image={cyn} name="Cynthia C. Onyilimba" role="Operations & Design Lead" />
+        <Header image={eli} name="Franklin Anozie" role="Co-founder" />
+      </div>
     </div>
   );
 }
